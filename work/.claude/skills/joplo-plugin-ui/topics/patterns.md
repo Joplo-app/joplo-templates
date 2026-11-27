@@ -176,4 +176,4 @@ From focus:
 Common pitfall: Only catalog components and the listed HTML tags exist; <br/> is UNKNOWN_COMPONENT, so write 'Line 1\nLine 2' inside <Text>
 
 Common pitfall: UI and HTML belong to this plugin: import author markers directly from @joplo-app/plugin-ui, explicitly enable ui in config.plugins, and read ui/components. The engine has no bare-name or old-IR compatibility layer.
-<!-- joplo-skill 0.8.0 sha256:dcaa26a9c641b770ed47d8c777d4d08f0fc1c56e4aaf455e1cf73a2c4666134e -->
+<!-- joplo-skill 0.8.1 sha256:dcaa26a9c641b770ed47d8c777d4d08f0fc1c56e4aaf455e1cf73a2c4666134e -->

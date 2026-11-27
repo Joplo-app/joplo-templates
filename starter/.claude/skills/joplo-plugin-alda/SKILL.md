@@ -3,7 +3,7 @@ name: joplo-plugin-alda
 description: "Use the Alda background music plugin in Joplo; read its entry, component recipes and recovery rules for this project."
 ---
 
-# Joplo plugin alda: Alda background music 0.8.0
+# Joplo plugin alda: Alda background music 0.8.1
 
 Author package: @joplo-app/plugin-alda
 # Alda background music: compose, inspect, render
@@ -187,4 +187,4 @@ General engine contracts: npx joplo skill plugins
 ## Installed references
 
 Engine contracts: [plugins](../joplo/topics/plugins.md).
-<!-- joplo-skill 0.8.0 sha256:f5a47f3c1fe00d66e1c82c0e190eb3d1d4fe2e04e31984785d1a539892158beb -->
+<!-- joplo-skill 0.8.1 sha256:02ed56ff9a7346aebf6a555062ff1da286b8df5f72b7e5b2d68afff84037bb8c -->

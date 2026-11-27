@@ -3,7 +3,7 @@ name: joplo-plugin-content
 description: "Use the Visual explainers plugin in Joplo; read its entry, component recipes and recovery rules for this project."
 ---
 
-# Joplo plugin content: Visual explainers 0.8.0
+# Joplo plugin content: Visual explainers 0.8.1
 
 Author package: @joplo-app/plugin-content
 # Joplo content production: content
@@ -165,4 +165,4 @@ General engine contracts: npx joplo skill plugins
 - [patterns](./topics/patterns.md): Recipes and individual pitfalls
 
 Engine contracts: [plugins](../joplo/topics/plugins.md).
-<!-- joplo-skill 0.8.0 sha256:096600f0a860e17eefdc5b8be9b383f0d2fa39510601ebd888237a5a3239a5f6 -->
+<!-- joplo-skill 0.8.1 sha256:d903d9311bd0968fb7cb61ccfdc5dbfbfe25d1f8a49d39f64fecd47f765addc8 -->

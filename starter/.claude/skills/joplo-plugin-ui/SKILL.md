@@ -3,7 +3,7 @@ name: joplo-plugin-ui
 description: "Use the Standard UI plugin in Joplo; read its entry, component recipes and recovery rules for this project."
 ---
 
-# Joplo plugin ui: Standard UI 0.8.0
+# Joplo plugin ui: Standard UI 0.8.1
 
 Author package: @joplo-app/plugin-ui
 # Standard UI: ui
@@ -40,4 +40,4 @@ General engine contracts: npx joplo skill plugins
 - [patterns](./topics/patterns.md): UI recipes and individual pitfalls
 
 Engine contracts: [plugins](../joplo/topics/plugins.md).
-<!-- joplo-skill 0.8.0 sha256:c2077c124749f37588fc0d6b1f248ec5c8bc5084e39fac4ac83a95decab77c97 -->
+<!-- joplo-skill 0.8.1 sha256:68e589713325e1a066c9e71f4fcc4e4a26cef0235ae16a03a509240da8b8f85b -->
